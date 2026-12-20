@@ -17,7 +17,7 @@
 ## Now
 
 - 📱 Just released our first two mobile games with **[Yuuko Games](https://www.yuukogames.com)**: **[Nook & Cranny](https://aleixferre.itch.io/nook-and-cranny)** and **[Threefold](https://yuukogames.itch.io/threefold)**
-- 🎥 Launched **[Vivistage](https://github.com/AleixFerre/Vivistage)**: step into a live 3D scene in your video calls
+- 🎥 Released **[Vivistage 1.0](https://github.com/AleixFerre/Vivistage)**: step into a live 3D scene in your video calls
 - 💻 Senior Web & Mobile Developer at **[ClearPeaks](https://www.clearpeaks.com)**, coordinating a team of 5 on the Flutter app and admin panel for Observation Deck
 - 🎮 Co-founder, game designer & developer at Yuuko Games since 2023
 
