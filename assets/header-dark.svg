@@ -1,46 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-label="Aleix Ferré — Game Programmer &amp; Designer, Senior Fullstack Developer. Co-founder of Yuuko Games.">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#161b2e"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ff5f8f"/>
-      <stop offset="1" stop-color="#8b7bff"/>
-    </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
-    </pattern>
-    <style>
-      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-      .m { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
-      @keyframes blink { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
-      .cursor { animation: blink 1.1s steps(1) infinite; }
-      @keyframes float { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
-      .float { animation: float 3.2s ease-in-out infinite; }
-      @media (prefers-reduced-motion: reduce) { .cursor, .float { animation: none; } }
-    </style>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="392" viewBox="0 0 1000 392" role="img" aria-label="Aleix Ferré — Senior Web &amp; Mobile Developer, Game Designer &amp; Developer. Co-founder of Yuuko Games.">
+<style>
+  .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .m { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+  @keyframes type { from { transform: translateX(0) } to { transform: translateX(160px) } }
+  .typing { transform: translateX(160px); animation: type .8s steps(8) .3s backwards; }
 
-  <rect width="1000" height="380" rx="24" fill="url(#bg)"/>
-  <rect width="1000" height="380" rx="24" fill="url(#grid)"/>
-  <rect x="64" y="64" width="72" height="8" rx="4" fill="url(#accent)"/>
+  @keyframes blink { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
+  .cursor { animation: blink 1.1s steps(1) infinite; }
+  @media (prefers-reduced-motion: reduce) { .typing, .row, .cursor { animation: none; } }
+</style>
+<defs><clipPath id="card"><rect width="1000" height="392" rx="20"/></clipPath></defs>
+<g clip-path="url(#card)">
+  <rect width="1000" height="392" fill="#0d1117"/>
+  <rect width="1000" height="46" fill="#161b22"/>
+  <rect y="46" width="1000" height="1" fill="#30363d"/>
+  <circle cx="32" cy="23" r="7.5" fill="#ff5f57"/><circle cx="57" cy="23" r="7.5" fill="#febc2e"/><circle cx="82" cy="23" r="7.5" fill="#28c840"/>
+  <text x="500.0" y="29" text-anchor="middle" class="m" font-size="16" fill="#8b949e">aleix@yuuko: ~</text>
 
-  <text x="64" y="150" class="t" font-size="76" font-weight="700" fill="#f0f6fc">Aleix Ferré</text>
-  <text x="64" y="206" class="t" font-size="34" fill="#c9d1d9">Game Programmer &amp; Designer</text>
-  <text x="64" y="250" class="t" font-size="34" fill="#c9d1d9">Senior Fullstack Developer</text>
-  <text x="64" y="318" class="m" font-size="28" fill="#8b949e">&gt; co-founder @ yuuko games <tspan class="cursor" fill="#ff5f8f">█</tspan></text>
 
-  <!-- pixel-art controller (single paths, so no seams when scaled) -->
-  <g class="float">
-    <g transform="translate(667 113) scale(1.2)" shape-rendering="crispEdges">
-      <path fill="#8b7bff" d="M16 0H208V16H224V128H160V96H64V128H0V16H16Z"/>
-      <path fill="#0d1117" d="M48 32H64V48H80V64H64V80H48V64H32V48H48Z"/>
-      <rect x="96" y="48" width="32" height="8" fill="#0d1117" opacity="0.6"/>
-      <rect x="160" y="32" width="16" height="16" fill="#ff5f8f"/>
-      <rect x="176" y="48" width="16" height="16" fill="#ffd166"/>
-      <rect x="144" y="48" width="16" height="16" fill="#06d6a0"/>
-      <rect x="160" y="64" width="16" height="16" fill="#4cc9f0"/>
-    </g>
+  <g shape-rendering="crispEdges" transform="translate(56 140) scale(1.03)">
+    <path fill="#8b7bff" d="M16 0H208V16H224V128H160V96H64V128H0V16H16Z"/>
+    <path fill="#0d1117" d="M48 32H64V48H80V64H64V80H48V64H32V48H48Z"/>
+    <rect x="96" y="48" width="32" height="8" fill="#0d1117" opacity="0.6"/>
+    <rect x="160" y="32" width="16" height="16" fill="#ff5f8f"/><rect x="176" y="48" width="16" height="16" fill="#ffd166"/>
+    <rect x="144" y="48" width="16" height="16" fill="#06d6a0"/><rect x="160" y="64" width="16" height="16" fill="#4cc9f0"/>
   </g>
+  <g shape-rendering="crispEdges"><rect x="330" y="326" width="36" height="18" fill="#30363d"/><rect x="366" y="326" width="36" height="18" fill="#ff5f8f"/><rect x="402" y="326" width="36" height="18" fill="#06d6a0"/><rect x="438" y="326" width="36" height="18" fill="#ffd166"/><rect x="474" y="326" width="36" height="18" fill="#4cc9f0"/><rect x="510" y="326" width="36" height="18" fill="#8b7bff"/><rect x="546" y="326" width="36" height="18" fill="#f0f6fc"/></g>
+
+  <text x="330" y="106" class="t row" style="animation-delay:.9s" font-size="40" font-weight="700" fill="#f0f6fc">Aleix Ferré</text>
+  <rect x="330" y="120" width="220" height="2" fill="#30363d" class="row" style="animation-delay:.9s"/>
+  <text x="330" y="158" class="m row" style="animation-delay:1.00s" font-size="27"><tspan fill="#ff5f8f" font-weight="700">Role</tspan><tspan x="462" fill="#c9d1d9">Senior Web &amp; Mobile Dev</tspan></text><text x="330" y="195" class="m row" style="animation-delay:1.12s" font-size="27"><tspan fill="#ff5f8f" font-weight="700">Also</tspan><tspan x="462" fill="#c9d1d9">Game Designer &amp; Developer</tspan></text><text x="330" y="232" class="m row" style="animation-delay:1.24s" font-size="27"><tspan fill="#ff5f8f" font-weight="700">Studio</tspan><tspan x="462" fill="#c9d1d9">Yuuko Games · co-founder</tspan></text><text x="330" y="269" class="m row" style="animation-delay:1.36s" font-size="27"><tspan fill="#ff5f8f" font-weight="700">Latest</tspan><tspan x="462" fill="#c9d1d9">Nook &amp; Cranny, Threefold</tspan></text><text x="330" y="306" class="m row" style="animation-delay:1.48s" font-size="27"><tspan fill="#ff5f8f" font-weight="700">Stack</tspan><tspan x="462" fill="#c9d1d9">Unity · Flutter · Angular</tspan></text>
+
+  <text x="48" y="370" class="m" font-size="27"><tspan fill="#06d6a0">aleix@yuuko</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#4cc9f0">~</tspan><tspan fill="#8b949e">$</tspan> <tspan class="cursor" fill="#ff5f8f">█</tspan></text>
+</g>
+<rect x=".5" y=".5" width="999" height="391" rx="20" fill="none" stroke="#30363d"/>
 </svg>
