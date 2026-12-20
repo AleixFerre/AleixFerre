@@ -17,6 +17,7 @@
 ## Now
 
 - 📱 Just released our first two mobile games with **[Yuuko Games](https://www.yuukogames.com)**: **[Nook & Cranny](https://aleixferre.itch.io/nook-and-cranny)** and **[Threefold](https://yuukogames.itch.io/threefold)**
+- 🎥 Launched the beta of **[Vivistage](https://github.com/AleixFerre/Vivistage)**: step into a live 3D scene in your video calls
 - 💻 Senior Web & Mobile Developer at **[ClearPeaks](https://www.clearpeaks.com)**, coordinating a team of 5 on the Flutter app and admin panel for Observation Deck
 - 🎮 Co-founder, game designer & developer at Yuuko Games since 2023
 
@@ -26,7 +27,7 @@
   <tr>
     <td width="140"><a href="https://aleixferre.itch.io/nook-and-cranny"><img width="140" alt="Nook & Cranny" src="https://img.itch.zone/aW1nLzM0MDcwNDYwLnBuZw==/315x250%23c/pNH3rc.png"></a></td>
     <td valign="top">
-      <h3><a href="https://aleixferre.itch.io/nook-and-cranny">Nook &amp; Cranny</a> <sup>NEW</sup></h3>
+      <h3><a href="https://aleixferre.itch.io/nook-and-cranny">Nook &amp; Cranny</a> <sup><sub>NEW</sub></sup></h3>
       A cosy hidden-object game. Turn little 3D rooms around with your finger, open the drawers and peek into the corners. No timer: 100 levels across ten places, plus an endless mode.
       <p><sub>📱 Android · 🌐 Web · Unity</sub></p>
     </td>
@@ -34,7 +35,7 @@
   <tr>
     <td width="140"><a href="https://yuukogames.itch.io/threefold"><img width="140" alt="Threefold" src="https://img.itch.zone/aW1nLzMwMjYwMjg5LnBuZw==/315x250%23c/GVA8gK.png"></a></td>
     <td valign="top">
-      <h3><a href="https://yuukogames.itch.io/threefold">Threefold</a> <sup>NEW</sup></h3>
+      <h3><a href="https://yuukogames.itch.io/threefold">Threefold</a> <sup><sub>NEW</sub></sup></h3>
       Match three, peel back the layers, beat the clock. Drag pixel-art characters between floating islands and pop the shelves before time runs out. 5,000 procedurally generated levels, each validated by simulation. In English, Spanish and Catalan.
       <p><sub>📱 Android · 🖥️ Windows · 🌐 Web · Flutter & Flame</sub></p>
     </td>
@@ -51,9 +52,29 @@
 
 <sub>More on itch.io: [24h Antes del Apocalipsis](https://yuukogames.itch.io/24h-antes-del-apocalipsis) · [TROC](https://aleixferre.itch.io/gamejam-girotronica-2026) · [El tren de la vida](https://aleixferre.itch.io/el-tren-de-la-vida) · [and more →](https://aleixferre.itch.io)</sub>
 
+## Tools
+
+<table>
+  <tr>
+    <td width="140"><a href="https://github.com/AleixFerre/Vivistage"><img width="140" alt="Vivistage" src="assets/vivistage-cover.png"></a></td>
+    <td valign="top">
+      <h3><a href="https://github.com/AleixFerre/Vivistage">Vivistage</a> <sup><sub>NEW · BETA</sub></sup></h3>
+      Step into the scene. A free Windows app that puts you inside a live, animated 3D scene in your video calls: NVIDIA Broadcast cuts you out of your webcam, Vivistage relights you to match the scene, and the result shows up as a <b>Vivistage Camera</b> in Teams, Zoom, Meet, Discord or OBS. <a href="https://github.com/AleixFerre/Vivistage/releases/tag/v1.0.0-beta.1">Download the beta →</a>
+      <p><sub>🖥️ Windows · Unity · C++ virtual camera · NVIDIA Broadcast</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="140"><a href="https://github.com/Yuuko-Games/USignals"><img width="140" alt="USignals" src="assets/usignals-cover.png"></a></td>
+    <td valign="top">
+      <h3><a href="https://github.com/Yuuko-Games/USignals">USignals</a></h3>
+      A lightweight reactive signals package for Unity. Declare values and values computed from other signals, and everything that depends on a signal updates automatically when it changes. Install it from Unity's Package Manager with the Git URL.
+      <p><sub>🧩 Unity package · C# · MIT · Open source</sub></p>
+    </td>
+  </tr>
+</table>
+
 ## Open source
 
-- **[USignals](https://github.com/Yuuko-Games/USignals)** — Lightweight reactive signals package for Unity · C#
 - **[Yuuko Games website](https://github.com/YuukoGamesStudio/yuukogamesstudio.github.io)** — The studio's site · Astro
 - **[aleixferre.com](https://github.com/AleixFerre/www.aleixferre.com)** — My personal site · Astro
 - **[projects.aleixferre.com](https://github.com/AleixFerre/projects.aleixferre.com)** — Every small experiment, served from one place
