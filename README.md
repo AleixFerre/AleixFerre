@@ -17,7 +17,7 @@
 ## Now
 
 - 📱 Just released our first two mobile games with **[Yuuko Games](https://www.yuukogames.com)**: **[Nook & Cranny](https://aleixferre.itch.io/nook-and-cranny)** and **[Threefold](https://yuukogames.itch.io/threefold)**
-- 🎥 Released **[Vivistage 1.0](https://github.com/AleixFerre/Vivistage)**: step into a live 3D scene in your video calls
+- 🎥 Released **[Matte Studio 1.0](https://github.com/AleixFerre/MatteStudio)**: step into a live 3D scene in your video calls
 - 💻 Senior Web & Mobile Developer at **[ClearPeaks](https://www.clearpeaks.com)**, coordinating a team of 5 on the Flutter app and admin panel for Observation Deck
 - 🎮 Co-founder, game designer & developer at Yuuko Games since 2023
 
@@ -56,10 +56,10 @@
 
 <table>
   <tr>
-    <td width="140"><a href="https://github.com/AleixFerre/Vivistage"><img width="140" alt="Vivistage" src="assets/vivistage-cover.png"></a></td>
+    <td width="140"><a href="https://github.com/AleixFerre/MatteStudio"><img width="140" alt="Matte Studio" src="assets/matte-studio-cover.png"></a></td>
     <td valign="top">
-      <h3><a href="https://github.com/AleixFerre/Vivistage">Vivistage</a> <sup><sub>NEW</sub></sup></h3>
-      Step into the scene. A free Windows app that puts you inside a live, animated 3D scene in your video calls: NVIDIA Broadcast cuts you out of your webcam, Vivistage relights you to match the scene, and the result shows up as a <b>Vivistage Camera</b> in Teams, Zoom, Meet, Discord or OBS. <a href="https://github.com/AleixFerre/Vivistage/releases/latest">Download →</a>
+      <h3><a href="https://github.com/AleixFerre/MatteStudio">Matte Studio</a> <sup><sub>NEW</sub></sup></h3>
+      Step into the scene. A free Windows app that puts you inside a live, animated 3D scene in your video calls: NVIDIA Broadcast cuts you out of your webcam, Matte Studio relights you to match the scene, and the result shows up as a <b>Matte Studio Camera</b> in Teams, Zoom, Meet, Discord or OBS. <a href="https://github.com/AleixFerre/MatteStudio/releases/latest">Download →</a>
       <p><sub>🖥️ Windows · Unity · C++ virtual camera · NVIDIA Broadcast</sub></p>
     </td>
   </tr>
